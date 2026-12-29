@@ -1,5 +1,7 @@
 # Brain Tumor Detection in MRI
 
+**Team project**
+
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
@@ -85,4 +87,4 @@ Useful options for `train`: `--epochs`, `--image-size`, `--dropout`, `--min-reca
 
 ---
 
-[Sara Darwish](https://github.com/sara-darwishh) · Computer Engineering, Lebanese American University
+Team project · [Sara Darwish](https://github.com/sara-darwishh) · Computer Engineering, Lebanese American University
